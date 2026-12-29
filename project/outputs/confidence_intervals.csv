@@ -1,0 +1,8 @@
+comparison,rate_a_pct,n_a,rate_b_pct,n_b,diff_pts,ci95_low,ci95_high
+"Total conversion: desktop vs mobile, after release",18.0,4000,11.3,6000,6.7,5.2,8.1
+Mobile checkout completion: after vs before release,61.8,1100,69.7,1030,-7.9,-11.9,-3.9
+Desktop checkout completion: after vs before release,80.0,900,79.7,870,0.3,-3.4,4.1
+"Android checkout completion: v6 vs v5, after release",45.2,310,69.5,210,-24.4,-32.3,-15.8
+"iOS checkout completion: v6 vs v5, after release",66.0,350,70.9,230,-4.9,-12.4,2.9
+"Android wallet payment success: v6 vs v5, after release",30.6,111,79.6,49,-49.0,-60.8,-32.9
+"Android card payment success: v6 vs v5, after release",70.0,120,82.7,104,-12.7,-23.3,-1.4

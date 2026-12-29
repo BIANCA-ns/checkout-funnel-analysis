@@ -1,0 +1,24 @@
+platform,version_group,first_error_code,users,users_not_recovered
+Android,v5 (legacy),card_declined,13,8
+Android,v5 (legacy),not_logged,9,5
+Android,v5 (legacy),address_mismatch,7,4
+Android,v5 (legacy),network_timeout,5,3
+Android,v5 (legacy),insufficient_funds,2,0
+Android,v6 (redesign),wallet_token_timeout,49,47
+Android,v6 (redesign),card_declined,22,15
+Android,v6 (redesign),insufficient_funds,16,13
+Android,v6 (redesign),network_timeout,11,7
+Android,v6 (redesign),address_mismatch,7,7
+Web,Web,card_declined,66,29
+Web,Web,insufficient_funds,25,14
+Web,Web,address_mismatch,21,8
+Web,Web,network_timeout,18,7
+iOS,v5 (legacy),card_declined,17,9
+iOS,v5 (legacy),not_logged,8,6
+iOS,v5 (legacy),address_mismatch,6,3
+iOS,v5 (legacy),insufficient_funds,2,1
+iOS,v5 (legacy),network_timeout,2,2
+iOS,v6 (redesign),card_declined,24,14
+iOS,v6 (redesign),insufficient_funds,21,14
+iOS,v6 (redesign),address_mismatch,10,6
+iOS,v6 (redesign),network_timeout,6,3

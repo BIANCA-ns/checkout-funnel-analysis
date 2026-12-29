@@ -1,0 +1,15 @@
+check,expected,actual,result
+Users found by only one method,0.0,0.0,PASS
+Users with a different funnel depth,0.0,0.0,PASS
+Users with a different device,0.0,0.0,PASS
+Case reference: viewers,10000.0,10000.0,PASS
+Case reference: carts,3000.0,3000.0,PASS
+Case reference: checkouts,2000.0,2000.0,PASS
+Case reference: buyers,1400.0,1400.0,PASS
+Case reference: desktop viewers,4000.0,4000.0,PASS
+Case reference: desktop buyers,720.0,720.0,PASS
+Case reference: mobile viewers,6000.0,6000.0,PASS
+Case reference: mobile buyers,680.0,680.0,PASS
+Case reference: total conversion %,14.0,14.0,PASS
+"Orders without a matching payment event, and the reverse",0.0,0.0,PASS
+SQL order value equals order-system value (USD),177785.09,177785.09,PASS

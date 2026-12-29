@@ -1,0 +1,7 @@
+period,device,viewers,carts,checkouts,shipping_submitted,payment_submitted,buyers,view_to_cart_pct,cart_to_checkout_pct,checkout_to_purchase_pct,total_conversion_pct
+After release,all,10000,3000,2000,1867,1745,1400,30.0,66.67,70.0,14.0
+After release,desktop,4000,1280,900,855,810,720,32.0,70.31,80.0,18.0
+After release,mobile,6000,1720,1100,1012,935,680,28.67,63.95,61.82,11.33
+Before release,all,9400,2830,1900,1774,1664,1411,30.11,67.14,74.26,15.01
+Before release,desktop,3900,1240,870,826,783,693,31.79,70.16,79.66,17.77
+Before release,mobile,5500,1590,1030,948,881,718,28.91,64.78,69.71,13.05

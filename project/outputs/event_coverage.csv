@@ -1,0 +1,6 @@
+app_version,product_view,add_to_cart,checkout_start,begin_checkout,shipping_submitted,payment_submitted,payment_error,payment_success
+5.8.2,4087,518,337,0,316,343,78,249
+5.9.0,13567,1852,1223,0,1128,1156,213,882
+6.0.0,4552,574,0,373,350,377,126,225
+6.1.0,3502,456,287,0,256,274,93,169
+web-2026.8,17913,2570,1820,0,1731,1813,287,1480

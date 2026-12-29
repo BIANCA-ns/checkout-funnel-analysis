@@ -1,0 +1,6 @@
+n,definition,viewers,carts,checkouts,buyers
+1,Final definition,10000,3000,2000,1400
+2,Naive count of distinct users per raw event,10031,3082,1709,1506
+3,"Final, without mapping begin_checkout",10000,3000,1627,1400
+4,"Final, no 7-day limit on purchase",10000,3000,2000,1450
+5,"Final, minus orders later cancelled",10000,3000,2000,1371

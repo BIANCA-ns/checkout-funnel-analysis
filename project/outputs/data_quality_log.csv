@@ -1,0 +1,8 @@
+n,issue,raw_rows,treatment
+1,Repeated event_id (client retries),913,Keep one row per event_id
+2,Events with no user_id (no tracking consent),2315,Excluded: cannot be followed across steps
+3,Internal QA events,314,Excluded
+4,Checkout event renamed to begin_checkout in v6.0.0,414,Mapped to checkout_start
+5,Inconsistent device labels,1332,Trimmed and lower-cased
+6,Orders with more than one payment_success event,17,Users counted once
+7,Payment errors logged without a code,76,Shown as not_logged

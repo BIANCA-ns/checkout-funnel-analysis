@@ -1,0 +1,9 @@
+region,device,checkouts,buyers,checkout_completion_pct
+Midwest,desktop,175,141,80.6
+Midwest,mobile,235,142,60.4
+Northeast,desktop,143,110,76.9
+Northeast,mobile,174,107,61.5
+South,desktop,374,303,81.0
+South,mobile,416,260,62.5
+West,desktop,208,166,79.8
+West,mobile,275,171,62.2

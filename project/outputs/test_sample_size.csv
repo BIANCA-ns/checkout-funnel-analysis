@@ -1,0 +1,6 @@
+baseline_pct,lift_pts,users_per_arm,weeks_at_current_traffic
+30.6,15,164,11.8
+30.6,20,94,6.8
+30.6,25,61,4.4
+30.6,30,43,3.1
+30.6,40,24,1.7

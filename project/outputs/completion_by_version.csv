@@ -1,0 +1,9 @@
+period,platform,version_group,checkouts,payment_submitted,buyers,checkout_completion_pct,payment_success_pct
+Before release,Android,v5 (legacy),465,398,321,69.0,80.7
+Before release,Web,Web,870,783,693,79.7,88.5
+Before release,iOS,v5 (legacy),565,483,397,70.3,82.2
+After release,Android,v5 (legacy),210,179,146,69.5,81.6
+After release,Android,v6 (redesign),310,261,140,45.2,53.6
+After release,Web,Web,900,810,720,80.0,88.9
+After release,iOS,v5 (legacy),230,198,163,70.9,82.3
+After release,iOS,v6 (redesign),350,297,231,66.0,77.8

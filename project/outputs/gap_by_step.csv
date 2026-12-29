@@ -1,0 +1,6 @@
+step_no,step,desktop_pct,mobile_pct,gap_pts,share_of_total_gap_pct
+1,View to cart,32.0,28.7,3.3,23.8
+2,Cart to checkout,70.3,64.0,6.4,20.5
+3,Checkout to shipping,95.0,92.0,3.0,6.9
+4,Shipping to payment,94.7,92.4,2.3,5.4
+5,Payment to purchase,88.9,72.7,16.2,43.4
