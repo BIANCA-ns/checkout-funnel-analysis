@@ -8,7 +8,7 @@ A checkout funnel analysis for **Marlowe Vale Beauty**, a fictional US cosmetics
 
 **Question.** Customers complained that they could not finish paying. Which step loses shoppers, and does mobile behave differently from desktop?
 
-**Answer.** Mobile sells less: 11.3% of mobile shoppers bought, against 18.0% on desktop. Payment is the step that explains most of that gap (43%). The weakest point is digital wallets on the new Android version, where 34 of 111 shoppers managed to pay, against 39 of 49 on the old version.
+**Answer.** Mobile sells less: 11.3% of mobile shoppers bought, against 18.0% on desktop. Payment is the step with the largest share of that gap (43%). The weakest point is digital wallets on the new Android version, where 34 of 111 shoppers managed to pay, against 39 of 49 on the old version.
 
 **Recommendation.** Have the Android payments team trace the wallet timeout first, then test the fix with random assignment. The data shows where the problem sits but does not prove that the new checkout caused it.
 
